@@ -1,0 +1,5 @@
+<!-- Change this line -->
+<a href="Amnesis-Latest.pdf" class="btn">↓ DOWNLOAD FULL BOOK – FREE PDF</a>
+
+<!-- To something like this -->
+<a href="https://github.com/yourusername/amnesis/raw/main/Amnesis-Open-Draft-v0.9.pdf" class="btn">↓ DOWNLOAD PDF (Open Draft v0.9)</a>
